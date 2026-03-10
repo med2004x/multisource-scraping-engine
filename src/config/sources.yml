@@ -1,0 +1,25 @@
+sources:
+  - id: vendor-directory
+    type: directory
+    delay_ms: 10
+    records:
+      - title: CRM vendor introduces pricing automation advisory package
+        snippet: Sales ops buyers are looking for pricing governance tooling.
+        url: https://example.test/vendor-directory/pricing-automation
+        tags: [pricing, crm, sales-ops]
+      - title: Lead routing platform adds regional queue controls
+        snippet: Revenue teams are segmenting assignments by geo and segment.
+        url: https://example.test/vendor-directory/lead-routing
+        tags: [routing, revenue-ops]
+  - id: marketplace-feed
+    type: marketplace
+    delay_ms: 5
+    records:
+      - title: Marketplace sellers request better subscription analytics
+        snippet: Operators need visibility into churn risk and plan adoption.
+        url: https://example.test/marketplace/subscription-analytics
+        tags: [subscription, analytics]
+      - title: Pricing experimentation tools rise in demand for PLG companies
+        snippet: Teams are comparing experiment guardrails and rollout cadence.
+        url: https://example.test/marketplace/pricing-experimentation
+        tags: [pricing, plg]
