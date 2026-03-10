@@ -1,0 +1,13 @@
+### List configured sources
+GET http://localhost:8082/sources
+
+### Start crawl
+POST http://localhost:8082/crawl
+Content-Type: application/json
+
+{
+  "source_ids": ["vendor-directory", "marketplace-feed"]
+}
+
+### Read job
+GET http://localhost:8082/jobs/job_0001

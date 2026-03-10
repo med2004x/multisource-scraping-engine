@@ -1,0 +1,9 @@
+sequenceDiagram
+    Operator->>API: POST /crawl
+    API->>Catalog: Load configured sources
+    Catalog->>Service: Selected source configs
+    Service->>Registry: Resolve adapter per source
+    Registry->>Adapters: Fetch sample records
+    Adapters-->>Service: Normalized source records
+    Service->>Store: Persist crawl job
+    Store-->>Operator: job id and record count

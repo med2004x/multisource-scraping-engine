@@ -1,0 +1,6 @@
+flowchart LR
+    SourceConfig --> Adapter[Adapter fetch]
+    Adapter --> Delay[Apply rate-limit delay]
+    Delay --> Normalize[Normalize listing payload]
+    Normalize --> Persist[Persist crawl job]
+    Persist --> Inspect[Inspect job and records]

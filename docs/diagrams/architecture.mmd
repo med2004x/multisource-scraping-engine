@@ -1,0 +1,7 @@
+graph TD
+    Operator --> API[FastAPI Scraping API]
+    API --> Catalog[Source Catalog Loader]
+    API --> Service[Async Crawl Service]
+    Service --> Registry[Adapter Registry]
+    Registry --> Adapters[Source Adapters]
+    Service --> Store[Job Store]
